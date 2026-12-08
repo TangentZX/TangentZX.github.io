@@ -176,10 +176,7 @@
   border-radius: 10px;
   border-collapse: separate;
   border-spacing: 0;
-  background:
-    radial-gradient(circle at 5% 0%, rgba(99, 102, 241, 0.12), transparent 34%),
-    radial-gradient(circle at 95% 10%, rgba(56, 189, 248, 0.09), transparent 38%),
-    rgba(255, 255, 255, 0.58);
+  background: rgba(255, 255, 255, 0.58);
   box-shadow: 0 7px 22px rgba(63, 81, 181, 0.07);
   font-size: 0.8rem;
   backdrop-filter: blur(12px);
@@ -213,10 +210,7 @@
 .md-typeset .md-typeset__table tbody tr:last-child td { border-bottom: 0; }
 
 [data-md-color-scheme="slate"] .md-typeset .md-typeset__table table:not([class]) {
-  background:
-    radial-gradient(circle at 5% 0%, rgba(99, 102, 241, 0.15), transparent 34%),
-    radial-gradient(circle at 95% 10%, rgba(56, 189, 248, 0.08), transparent 38%),
-    rgba(33, 37, 43, 0.66);
+  background: rgba(33, 37, 43, 0.66);
 }
 
 [data-md-color-scheme="slate"] .md-typeset .md-typeset__table th {
